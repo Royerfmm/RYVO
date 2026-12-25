@@ -1,0 +1,85 @@
+# RYVO
+
+**Control. Automate. Grow.**
+
+RYVO es una app gratuita para Windows que prepara y transmite tus lives de TikTok. Junta en una sola ventana la escena, el chat, las alertas, los juegos con tu público y la pantalla de tu teléfono.
+
+### [Descargar RYVO Beta para Windows](https://ryvo.ryvo-17a32c.workers.dev/descargar/beta)
+
+![Estudio de RYVO: la escena, el chat y las fuentes](imagenes/estudio.png)
+
+## Para qué sirve
+
+- **Muestra tu juego.** Trae la pantalla y el sonido de un iPad, un iPhone o un Android por cable, sin abrir otros programas.
+- **Arma tu escena.** Mueve, recorta y ordena cámara, juego, imágenes, textos y videos con el mouse, y cambia entre varias escenas.
+- **Lee tu chat.** Comentarios, regalos, likes y seguidores en tu panel, y una voz que lee los comentarios con filtro. No pide tu contraseña de TikTok.
+- **Reacciona sola.** Un regalo, un seguidor o un comentario puede mostrar una alerta, sonar, hablar, sumar tiempo o cambiar de escena.
+- **Haz jugar a tu público.** Paracaidistas, Adivina la imagen, Escuadrón, retos y predicciones. Jugar es gratis.
+- **Muestra más.** Metas, tops de likes y donadores, chat en pantalla, cronómetros y contadores, con tu letra y tus colores.
+- **Pon música.** De tu carpeta, o de Spotify con pedidos del chat.
+- **Mide tus lives.** Espectadores, likes y seguidores, minuto a minuto y comparados con tus lives anteriores.
+
+| Overlays listos para tu live | Acciones para cada regalo |
+| --- | --- |
+| ![Ventana de overlays](imagenes/overlays.png) | ![Ventana de acciones](imagenes/acciones.png) |
+
+## Beta y Premium
+
+Las dos son gratis. La Beta se descarga aquí; Premium se activa con una clave que entrega el desarrollador.
+
+| | Beta | Premium |
+| --- | :---: | :---: |
+| Pantalla de iPad, iPhone y Android | Sí | Sí |
+| Alertas, acciones, overlays y juegos del chat | Sí | Sí |
+| Música, Spotify, atajos y estadísticas | Sí | Sí |
+| Voz que lee el chat | Las de Windows | Las de Windows y diez naturales |
+| Escenas | 3 | 12 |
+| Bot con IA que conversa con el chat | | Sí |
+| Subtítulos en vivo y traducidos | | Sí |
+| Clips editados para redes | | Sí |
+| Aldea y Arena, mundos que mueve el chat | | Sí |
+| Alertas de donaciones, videos en Acciones y transiciones propias | | Sí |
+
+### Pide tu clave de Premium
+
+Escríbele a **Royer Moreno**:
+
+- WhatsApp: [+593 99 274 5397](https://wa.me/593992745397)
+- Correo: [royerldu1@gmail.com](mailto:royerldu1@gmail.com?subject=RYVO%20Premium)
+
+Si ya usas la Beta, abre **Ayuda**, pega la clave en **Pasar a Premium** y RYVO se actualiza sola. Conservas tus escenas y ajustes.
+
+## Instalar la Beta
+
+Necesitas Windows 10 u 11 de 64 bits, unos 2 GB libres e internet.
+
+1. [Descarga el instalador](https://ryvo.ryvo-17a32c.workers.dev/descargar/beta) y ábrelo.
+2. Si Windows dice «Windows protegió su PC», pulsa **Más información** y **Ejecutar de todas formas**. Sale porque RYVO no tiene una firma comercial de pago.
+3. RYVO se instala solo para tu usuario, sin pedir permiso de administrador, y se abre al terminar.
+4. Lee y acepta los términos.
+5. En **Estudio**, pulsa **Descargar motor**. Son 236 MB, una sola vez.
+6. En **Conexiones**, elige cámara, micrófono y cómo vas a transmitir, y escribe tu usuario de TikTok.
+
+En **Ayuda** hay guías paso a paso para TikTok LIVE Studio, iPad, iPhone, Android, Spotify y los permisos de Windows.
+
+![Ayuda: guías y buzón con el desarrollador](imagenes/ayuda.png)
+
+RYVO avisa cuando hay una versión nueva y se actualiza con un botón. Para quitarla, usa **Aplicaciones instaladas** de Windows. Tus ajustes quedan en `%APPDATA%\RYVO Live`, por si vuelves.
+
+## Sugerencias, errores y ayuda
+
+Lo más rápido es **Ayuda** dentro de RYVO: tu mensaje le llega directo al desarrollador y la respuesta aparece ahí mismo. También puedes abrir un [issue](https://github.com/Royerfmm/RYVO/issues) o usar el correo o el WhatsApp de arriba. En un issue, no publiques claves ni datos personales.
+
+## Preguntas frecuentes
+
+**¿Puedo salir en vivo directo desde RYVO?** Sí, si TikTok u otra plataforma te da servidor y clave. Si no, RYVO aparece como una cámara o una ventana en TikTok LIVE Studio.
+
+**¿Funciona en Mac?** Todavía no.
+
+**¿Qué datos envía?** Los mensajes que tú escribes y, solo si lo aceptas, los fallos de la app sin tus datos. En Premium, además, lo necesario para comprobar tu clave. No envía tu cámara, tu voz ni el chat de tu live.
+
+**¿Por qué dejó de leer el chat?** TikTok no ofrece una conexión oficial y a veces cambia algo. Actualiza RYVO o avísanos desde **Ayuda**.
+
+## Licencias
+
+RYVO se reparte gratis. Los programas de código abierto que incluye y sus licencias están en [LICENCIAS.md](LICENCIAS.md), y el código de los que lo requieren, en [`native`](native). RYVO es independiente: no está afiliada a TikTok, Apple, Google, Spotify ni OBS.
