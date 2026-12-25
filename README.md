@@ -2,17 +2,20 @@
 
 **Control. Automate. Grow.**
 
-RYVO es una app gratuita para Windows que prepara y transmite tus lives de TikTok. Junta en una sola ventana la escena, el chat, las alertas, los juegos con tu público y la pantalla de tu teléfono.
+RYVO es una app gratuita para Windows que prepara y transmite tus lives de TikTok y de otras plataformas. Junta en una sola ventana la escena, el chat, las alertas, los juegos con tu público y la pantalla de tu iPhone, iPad o Android, **sin capturadora de video**.
 
 ### [Descargar RYVO Beta para Windows](https://ryvo.ryvo-17a32c.workers.dev/descargar/beta)
 
 ¿Transmites desde el celular? Usa [RYVO Lite para Android](#ryvo-lite-para-android).
 
+**Próximamente:** RYVO para Mac, iPad y iPhone. Estamos en desarrollo.
+
 ![Estudio de RYVO: la escena, el chat y las fuentes](imagenes/estudio.png)
 
 ## Para qué sirve
 
-- **Muestra tu juego.** Trae la pantalla y el sonido de un iPad, un iPhone o un Android por cable, sin abrir otros programas.
+- **Captura tu celular sin capturadora.** Conecta un iPhone, un iPad o un Android con su cable USB y RYVO muestra su pantalla y su sonido en tu live. No compras una capturadora de video ni abres otros programas.
+- **Transmite donde quieras.** TikTok, YouTube, Twitch, Kick o cualquier plataforma que te dé servidor y clave, de una en una. [Mira cómo](#transmitir-a-otras-plataformas).
 - **Arma tu escena.** Mueve, recorta y ordena cámara, juego, imágenes, textos y videos con el mouse, y cambia entre varias escenas.
 - **Lee tu chat.** Comentarios, regalos, likes y seguidores en tu panel, y una voz que lee los comentarios con filtro. No pide tu contraseña de TikTok.
 - **Reacciona sola.** Un regalo, un seguidor o un comentario puede mostrar una alerta, sonar, hablar, sumar tiempo o cambiar de escena.
@@ -25,13 +28,23 @@ RYVO es una app gratuita para Windows que prepara y transmite tus lives de TikTo
 | --- | --- |
 | ![Ventana de overlays](imagenes/overlays.png) | ![Ventana de acciones](imagenes/acciones.png) |
 
+## Transmitir a otras plataformas
+
+RYVO saca tu live de dos maneras:
+
+- **Con servidor y clave:** copia los que te da la plataforma y pégalos en **Conexiones**. Sirve para las que aceptan RTMP o SRT, como YouTube, Twitch y Kick, y para TikTok si tu cuenta tiene clave.
+- **Como cámara o ventana:** elige RYVO dentro de TikTok LIVE Studio o de otro programa que reciba una cámara.
+
+Se transmite a una plataforma a la vez. El chat, los regalos y las alertas funcionan con TikTok.
+
 ## Beta y Premium
 
 Las dos son gratis. La Beta se descarga aquí; Premium se activa con una clave que entrega el desarrollador.
 
 | | Beta | Premium |
 | --- | :---: | :---: |
-| Pantalla de iPad, iPhone y Android | Sí | Sí |
+| Pantalla de iPhone, iPad y Android, sin capturadora | Sí | Sí |
+| Transmitir a TikTok y a otras plataformas | Sí | Sí |
 | Alertas, acciones, overlays y juegos del chat | Sí | Sí |
 | Música, Spotify, atajos y estadísticas | Sí | Sí |
 | Voz que lee el chat | Las de Windows | Las de Windows y diez naturales |
@@ -104,11 +117,21 @@ Lo más rápido es **Ayuda** dentro de RYVO: tu mensaje le llega directo al desa
 
 **¿Puedo salir en vivo directo desde RYVO?** Sí, si TikTok u otra plataforma te da servidor y clave. Si no, RYVO aparece como una cámara o una ventana en TikTok LIVE Studio.
 
-**¿Funciona en Mac?** Todavía no.
+**¿Necesito una capturadora de video?** No. Basta el cable USB de tu iPhone, iPad o Android.
+
+**¿Habrá versión para Mac, iPad y iPhone?** Sí, estamos en desarrollo. Se anunciará en esta página.
 
 **¿Qué datos envía?** Los mensajes que tú escribes y, solo si lo aceptas, los fallos de la app sin tus datos. En Premium, además, lo necesario para comprobar tu clave. No envía tu cámara, tu voz ni el chat de tu live.
 
 **¿Por qué dejó de leer el chat?** TikTok no ofrece una conexión oficial y a veces cambia algo. Actualiza RYVO o avísanos desde **Ayuda**.
+
+## Apoya el proyecto
+
+RYVO es gratis. Si te sirve y quieres ayudar a que siga creciendo, puedes hacer una donación voluntaria:
+
+### [Donar con PayPal](https://www.paypal.com/paypalme/royerfm)
+
+Donar no es necesario para usar RYVO ni para pedir una clave de Premium.
 
 ## Licencias
 
