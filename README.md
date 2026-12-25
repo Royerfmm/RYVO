@@ -66,6 +66,33 @@ En **Ayuda** hay guías paso a paso para TikTok LIVE Studio, iPad, iPhone, Andro
 
 RYVO avisa cuando hay una versión nueva y se actualiza con un botón. Para quitarla, usa **Aplicaciones instaladas** de Windows. Tus ajustes quedan en `%APPDATA%\RYVO Live`, por si vuelves.
 
+## RYVO Lite para Android
+
+El bot de tu live, en el mismo celular con el que juegas. Se conecta al chat de tu live de TikTok y sigue trabajando mientras tu juego está abierto. No pide tu contraseña y pesa menos de 1 MB.
+
+| | | |
+|---|---|---|
+| ![RYVO Lite conectado a un live](imagenes/lite-inicio.png) | ![Acciones de sonido](imagenes/lite-acciones.png) | ![Ajustes de la voz](imagenes/lite-voz.png) |
+
+- **Voz del chat:** lee los comentarios en español y salta groserías, enlaces y teléfonos. Tú eliges si lee a todos, a tus seguidores o a tus moderadores.
+- **Acciones de sonido:** un sonido para cada regalo, seguidor, compartido, meta de me gusta o comentario. Trae cinco y puedes usar los tuyos.
+- **Control sin salir del juego:** calla la voz o desconéctate desde la notificación.
+
+Lite no tiene overlays, juegos ni inteligencia artificial: eso está en las versiones para PC.
+
+### Instalar RYVO Lite
+
+Necesitas Android 8 o una versión más nueva.
+
+1. En tu celular, [descarga RYVO Lite](https://ryvo.ryvo-17a32c.workers.dev/descargar/lite).
+2. Abre el archivo. Si Android te lo pide, permite instalar aplicaciones desde tu navegador.
+3. Abre RYVO Lite y acepta los permisos de «Antes de abrir tu juego».
+4. Escribe tu usuario de TikTok, inicia tu live y toca **Conectar**.
+
+En celulares HONOR y Huawei hay un paso más para que el sistema no cierre la app: está en la misma app, en **Más > Guía > Que no se cierre**.
+
+RYVO Lite no está afiliada a TikTok. Lee el chat público de tu live por medio de un servicio externo, Euler Stream, que recibe el número de tu live y tu dirección de internet.
+
 ## Sugerencias, errores y ayuda
 
 Lo más rápido es **Ayuda** dentro de RYVO: tu mensaje le llega directo al desarrollador y la respuesta aparece ahí mismo. También puedes abrir un [issue](https://github.com/Royerfmm/RYVO/issues) o usar el correo o el WhatsApp de arriba. En un issue, no publiques claves ni datos personales.
