@@ -6,6 +6,8 @@ RYVO es una app gratuita para Windows que prepara y transmite tus lives de TikTo
 
 ### [Descargar RYVO Beta para Windows](https://ryvo.ryvo-17a32c.workers.dev/descargar/beta)
 
+¿Transmites desde el celular? Usa [RYVO Lite para Android](#ryvo-lite-para-android).
+
 ![Estudio de RYVO: la escena, el chat y las fuentes](imagenes/estudio.png)
 
 ## Para qué sirve
