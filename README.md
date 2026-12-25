@@ -35,6 +35,7 @@ Las dos son gratis. La Beta se descarga aquí; Premium se activa con una clave q
 | Alertas, acciones, overlays y juegos del chat | Sí | Sí |
 | Música, Spotify, atajos y estadísticas | Sí | Sí |
 | Voz que lee el chat | Las de Windows | Las de Windows y diez naturales |
+| Tus voces de [VoiceStudio](https://github.com/debpalash/VoiceStudio) | | Sí |
 | Escenas | 3 | 12 |
 | Bot con IA que conversa con el chat | | Sí |
 | Subtítulos en vivo y traducidos | | Sí |
